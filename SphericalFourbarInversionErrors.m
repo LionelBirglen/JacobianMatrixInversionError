@@ -1,9 +1,9 @@
 % SphericalFourbarInversionErrors.m
-% MATLAB version converted and debugged from Julia
+% MATLAB version converted 
 
 % Returns:
 % 1
-% 1.2682
+% 2.2407
 % 40.6685
 
 n = 100; % number of samples
@@ -156,6 +156,15 @@ ylabel('Error Norm');
 legend('show');
 title('Spherical Fourbar Matrix Inversion Error Metrics');
 grid on;
+
+figure;
+[counts,centers] = hist([E_K E_inv E_svd],100);
+bar(centers,counts)
+legend('K Inv.','Matlab Num. Inv.','SVD Num. Inv.');
+xlabel('Error Norm');
+ylabel('Frequency');
+axis([0 0.2e-15 0 80])
+grid on
 
 median(E_K)/median(E_K)
 median(E_inv)/median(E_K)

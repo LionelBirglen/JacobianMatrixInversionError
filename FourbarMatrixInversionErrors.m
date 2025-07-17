@@ -3,10 +3,10 @@
 
 % Returns:
 % 1
-% 2
+% 4
 % 258.9172
 
-clear; clc;
+clear; clc; close all
 
 Lambda = [0 1 0;
           0 0 1;
@@ -84,6 +84,15 @@ ylabel('Error Norm');
 legend;
 title('Matrix Inversion Error Metrics for Four-Bar Linkage');
 grid on;
+
+figure;
+[counts,centers] = hist([E_K E_inv E_svd],100);
+bar(centers,counts)
+legend('K Inv.','Matlab Num. Inv.','SVD Num. Inv.');
+xlabel('Error Norm');
+ylabel('Frequency');
+axis([0 0.2e-15 0 80])
+grid on
 
 
 disp(median(E_K)/median(E_K))
