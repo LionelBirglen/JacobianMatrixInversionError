@@ -4,8 +4,8 @@ Various Matlab, Julia, Python, and C++ scripts measuring the errors introduced w
 <br>
 Used softare packages:<br>
 - Matlab R2024b (https://www.mathworks.com/products/matlab.html)
-- Julia 1.11.2 (https://julialang.org/downloads/) with libraries IJulia v1.26.0 and Plots v1.40.9
-- Python 3.12.1 (https://www.python.org/downloads/) with libraries NumPy v2.2.6 and Matplotlib v3.10.3
+- Julia 1.11.2 (https://julialang.org/downloads/) with libraries IJulia v1.26.0 and Plots v1.40.9 (plot library is optional)
+- Python 3.12.1 (https://www.python.org/downloads/) with libraries NumPy v2.2.6 and Matplotlib v3.10.3 (plot library is optional)
 - Arduino 1.8.19 (https://www.arduino.cc/en/software/) with libraries Eigen 0.3.2<br>
 <br>
 Matlab/Julia/Python reported results (see comments in files) on Win10 64-bit v22H2 with Intel i7-6700K CPU.<br>
