@@ -2,7 +2,7 @@
 
 Various Matlab, Julia, Python, and C++ scripts measuring the errors introduced when computing the inverse of the Jacobian matrix of a linkages using three methods: standard numerical package inverse function, singular value decomposition, and analytical wrench/twist inverse.<br>
 <br>
-Used softare packages:<br>
+Used software packages:<br>
 - Matlab R2024b (https://www.mathworks.com/products/matlab.html)
 - Julia 1.11.2 (https://julialang.org/downloads/) with libraries IJulia v1.26.0 and Plots v1.40.9 (plot library is optional)
 - Python 3.12.1 (https://www.python.org/downloads/) with libraries NumPy v2.2.6 and Matplotlib v3.10.3 (plot library is optional)
