@@ -3,11 +3,11 @@
 Various Matlab, Julia, Python, and C++ scripts measuring the errors introduced when computing the inverse of the Jacobian matrix of a linkages using three methods: standard numerical package inverse function, singular value decomposition, and analytical wrench/twist inverse.<br>
 
 Used softare packages:
-- Matlab R2023a (https://www.mathworks.com/products/matlab.html)
-- Julia 1.8.5 (https://julialang.org/downloads/)
+- Matlab R2024b (https://www.mathworks.com/products/matlab.html)
+- Julia 1.11.2 (https://julialang.org/downloads/)
 - Python 3.11 (https://www.python.org/downloads/)
 - Arduino 1.8.19 (https://www.arduino.cc/en/software/) with libraries Eigen 0.3.2 (https://github.com/hideakitai/ArduinoEigen)
-Matlab/Julia/Python reported results (see comments in files) on Win11 64-bit.
+Matlab/Julia/Python reported results (see comments in files) on Win10 64-bit.
 C++ reported results (idem) with a SeeedStudio XIAO series ESP32-C3 using ESP32 board driver version 3.3.2.
 
 Original Julia scripts from Joseph Massin<br>
