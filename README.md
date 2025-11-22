@@ -8,7 +8,7 @@ Used softare packages:<br>
 - Python 3.12.1 (https://www.python.org/downloads/) with libraries NumPy v2.2.6 and Matplotlib v3.10.3
 - Arduino 1.8.19 (https://www.arduino.cc/en/software/) with libraries Eigen 0.3.2 (https://github.com/hideakitai/ArduinoEigen)<br>
 <br>
-Matlab/Julia/Python reported results (see comments in files) on Win10 64-bit.<br>
+Matlab/Julia/Python reported results (see comments in files) on Win10 64-bit v22H2.<br>
 C++ reported results (idem) with a SeeedStudio XIAO series ESP32-C3 using the ESP32 board driver version 3.3.2.<br>
 <br>
 Original Julia scripts from Joseph Massin<br>
