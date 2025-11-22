@@ -1,15 +1,15 @@
 # Jacobian Matrix Inversion Error
 
 Various Matlab, Julia, Python, and C++ scripts measuring the errors introduced when computing the inverse of the Jacobian matrix of a linkages using three methods: standard numerical package inverse function, singular value decomposition, and analytical wrench/twist inverse.<br>
-
-Used softare packages:
+<br>
+Used softare packages:<br>
 - Matlab R2024b (https://www.mathworks.com/products/matlab.html)
 - Julia 1.11.2 (https://julialang.org/downloads/) with libraries IJulia v1.26.0 and Plots v1.40.9
 - Python 3.12.1 (https://www.python.org/downloads/) with libraries NumPy v2.2.6 and Matplotlib v3.10.3
-- Arduino 1.8.19 (https://www.arduino.cc/en/software/) with libraries Eigen 0.3.2 (https://github.com/hideakitai/ArduinoEigen)
-Matlab/Julia/Python reported results (see comments in files) on Win10 64-bit.
-C++ reported results (idem) with a SeeedStudio XIAO series ESP32-C3 using the ESP32 board driver version 3.3.2.
-
+- Arduino 1.8.19 (https://www.arduino.cc/en/software/) with libraries Eigen 0.3.2 (https://github.com/hideakitai/ArduinoEigen)<br>
+Matlab/Julia/Python reported results (see comments in files) on Win10 64-bit.<br>
+C++ reported results (idem) with a SeeedStudio XIAO series ESP32-C3 using the ESP32 board driver version 3.3.2.<br>
+<br>
 Original Julia scripts from Joseph Massin<br>
 Modified by Lionel Birglen<br>
 Matlab, Python, and C++ scripts by Lionel Birglen<br>
