@@ -10,8 +10,4 @@ Used software packages:<br>
 <br>
 Matlab/Julia/Python reported results (see comments in files) on Win10 64-bit v22H2 with Intel i7-6700K CPU.<br>
 C++ reported results (idem) with a SeeedStudio XIAO series ESP32-C3 using the Espressif driver v3.3.2. Expressif RISC-V GNU C++ compiler version is 14.2.0.<br>
-<br>
-Original Julia scripts from Joseph Massin<br>
-Modified by Lionel Birglen<br>
-Matlab, Python, and C++ scripts by Lionel Birglen<br>
-Polytechnique Montreal, 2025
+
