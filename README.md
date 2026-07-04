@@ -10,4 +10,6 @@ Used software packages:<br>
 <br>
 Matlab/Julia/Python reported results (see comments in files) on Win10 64-bit v22H2 with Intel i7-6700K CPU.<br>
 C++ reported results (idem) with a SeeedStudio XIAO series ESP32-C3 using the Espressif driver v3.3.2. Expressif RISC-V GNU C++ compiler version is 14.2.0.<br>
-
+<br>
+This constitutes the supplementary material referred in the following reference:<br>
+J. Massin and L. Birglen, "On Solving the Differential Direct Kinematics of Planar, Spherical, Orientational, and Translational Linkages," in IEEE Transactions on Robotics, vol. 42, pp. 1714-1728, 2026, doi: 10.1109/TRO.2026.3677061.
